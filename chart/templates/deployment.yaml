@@ -4,7 +4,7 @@ metadata:
   labels:
     app: {{ .Values.labels.app }}
   name: {{ .Values.name }}
-  namespace: dev
+  namespace: x-shop
 spec:
   replicas: {{ .Values.replicaCount }}
   selector:
