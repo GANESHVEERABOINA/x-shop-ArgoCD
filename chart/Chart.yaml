@@ -1,0 +1,6 @@
+apiVersion: v2
+name: x-shop
+Description: x-shop helm charts
+type: application
+version: 0.0.1
+appVersion: "0.1"

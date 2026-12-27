@@ -1,0 +1,18 @@
+name: admin
+replicaCount: 3
+labels:
+  app: admin
+containers:
+  name: admin
+  repository: ganeshveeraboina/x-shop
+  tag: admin-v0.1
+  containerPort: 8080
+service:
+  name: admin-svc
+  port: 80
+  type: ClusterIP
+  targetPort: 8080
+env:
+  - name: VITE_BACKEND_URL
+    value: "/api"
+
