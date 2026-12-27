@@ -2,11 +2,11 @@ name: backend
 labels:
   app: backend
 replicaCount: 3
-namespace: dev
+namespace: x-shop
 containers:
   name: backend
   repository: ganeshveeraboina/x-shop
-  tag: backend-v0.2
+  tag: backend-v0.1
   containerPort: 4000
 service:
   name: backend-svc
