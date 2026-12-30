@@ -6,7 +6,7 @@ labels:
 containers:
   name: admin
   repository: ganeshveeraboina/x-shop
-  tag: admin-v1.6
+  tag: admin-v1.8
   containerPort: 8080
 service:
   name: admin-svc
