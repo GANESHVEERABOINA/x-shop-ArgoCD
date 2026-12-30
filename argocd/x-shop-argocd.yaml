@@ -18,7 +18,7 @@ spec:
     spec:
       project: default
       source:
-        repoURL: https://github.com/GANESHVEERABOINA/x-shop-gitops.git
+        repoURL: https://github.com/GANESHVEERABOINA/x-shop-ArgoCD.git
         targetRevision: main
         path: chart
         helm:
@@ -45,7 +45,7 @@ metadata:
 spec:
   project: default
   source:
-    repoURL: https://github.com/GANESHVEERABOINA/x-shop-gitops.git
+    repoURL: https://github.com/GANESHVEERABOINA/x-shop-ArgoCD.git
     targetRevision: main
     path: ingress
   destination:

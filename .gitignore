@@ -1,0 +1,57 @@
+# --- Secrets & Environment Files ---
+.env
+.env.*
+!.env.example
+*secret*
+*secrets*
+*.secret
+*.secrets
+credentials.json
+config.json
+
+# --- SSH, TLS & Cloud Keys ---
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+id_rsa
+id_rsa.pub
+*.ppk
+
+# --- Kubernetes & Helm ---
+kubeconfig
+*.kubeconfig
+config.yaml
+charts/*.tgz
+
+# --- Terraform ---
+.terraform/
+.terraform.lock.hcl
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+!example.tfvars
+crash.log
+override.tf
+override.tf.json
+
+# --- Ansible ---
+*.retry
+.vault_pass
+vault_password*
+
+# --- Node.js / Build Artifacts ---
+node_modules/
+dist/
+build/
+.cache/
+npm-debug.log*
+
+# --- OS & IDE ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
