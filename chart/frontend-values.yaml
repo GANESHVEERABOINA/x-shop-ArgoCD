@@ -5,7 +5,7 @@ labels:
 containers:
   name: frontend
   repository: ganeshveeraboina/x-shop
-  tag: frontend-v1.3
+  tag: frontend-v1.6
   imagePullPolicy: Always
   containerPort: 8080
 service:
