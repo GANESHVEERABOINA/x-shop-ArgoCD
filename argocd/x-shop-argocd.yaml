@@ -27,7 +27,7 @@ spec:
             - '{{service}}-values.yaml'
       destination:
         server: https://kubernetes.default.svc
-        namespace: dev
+        namespace: x-shop
       syncPolicy:
         automated:
           prune: true
@@ -50,7 +50,7 @@ spec:
     path: ingress
   destination:
     server: https://kubernetes.default.svc
-    namespace: dev
+    namespace: x-shop
   syncPolicy:
     automated:
       prune: true

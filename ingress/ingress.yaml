@@ -2,7 +2,7 @@ apiVersion: networking.k8s.io/v1
 kind: Ingress
 metadata:
   name: x-shop-ingress
-  namespace: dev
+  namespace: x-shop
 spec:
   ingressClassName: traefik
   rules:

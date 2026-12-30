@@ -1,5 +1,6 @@
 name: admin
 replicaCount: 3
+namespace: x-shop
 labels:
   app: admin
 containers:
